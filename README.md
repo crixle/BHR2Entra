@@ -15,6 +15,12 @@
       5. `View Only` enabled for Dashboard Access and can view `All Data`
    4. Sign-in with the non-employee user's account and note its API key.
 
+# Build Image
+1. `git clone` this repository.
+2. `cd BHR2Entra/docker`
+3. `docker build -t bhr2entra:latest .` <br>
+To update, enter the directory and run `git pull`
+
 ## Environment Variables
 | Name                | Description                                                              | Required | Type   | Default |
 |---------------------|--------------------------------------------------------------------------|----------|--------|---------|
