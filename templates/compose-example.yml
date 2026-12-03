@@ -1,6 +1,7 @@
 services:
   bhr2entra:
     image: bhr2entra:latest
+    container_name: bhr2entra
     environment:
       - BHR_API=${BHR_API}
       - BHR_SUB=${BHR_SUB}
