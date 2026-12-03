@@ -2,13 +2,13 @@ services:
   bhr2entra:
     image: bhr2entra:latest
     environment:
-      - BHR_API=
-      - BHR_SUB=
-      - APP_CLIENT_ID=
-      - APP_SECRET_KEY=
-      - RECIPIENT_EMAIL=
-      - SEND_AS_EMAIL=
-      - TENANT_ID=
-      - NEW_USER_PASSWORD=
-      - EMAIL_DOMAIN=
-      - NO_SUPERVISOR_UPNS=
+      - BHR_API=${BHR_API}
+      - BHR_SUB=${BHR_SUB}
+      - APP_CLIENT_ID=${APP_CLIENT_ID}
+      - APP_SECRET_KEY=${APP_SECRET_KEY}
+      - RECIPIENT_EMAIL=${RECIPIENT_EMAIL}
+      - SEND_AS_EMAIL=${SEND_AS_EMAIL}
+      - TENANT_ID=${TENANT_ID}
+      - NEW_USER_PASSWORD=${NEW_USER_PASSWORD}
+      - EMAIL_DOMAIN=${EMAIL_DOMAIN}
+      - NO_SUPERVISOR_UPNS=${NO_SUPERVISOR_UPNS}
