@@ -1,0 +1,11 @@
+services:
+  sted:
+    image: sted:latest
+    environment:
+      - BHR_API=
+      - STORAGE_CONNECTION_STRING=
+      - RECIPIENT_EMAIL=
+      - SEND_AS_EMAIL=
+      - TENANT_ID=
+      - APP_CLIENT_ID=
+      - APP_SECRET_KEY=

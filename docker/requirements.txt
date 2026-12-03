@@ -1,0 +1,9 @@
+dictdiffer==0.9.0
+Requests==2.32.4
+azure.storage.blob
+azure-identity
+msgraph-sdk
+asyncio
+logging
+python-dotenv
+azure-core
