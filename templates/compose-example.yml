@@ -2,6 +2,8 @@ services:
   bhr2entra:
     image: bhr2entra:latest
     container_name: bhr2entra
+    #volumes:
+    #  - ./prior_directory.json:/BHR2ENTRA/prior_directory.json # Enable if you want prior directory persistence through container restarts.
     environment:
       - BHR_API=${BHR_API}
       - BHR_SUB=${BHR_SUB}
