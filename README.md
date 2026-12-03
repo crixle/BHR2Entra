@@ -1,7 +1,5 @@
-# STED
-### Synchronization Tool for Employee Data
-
-A one-way synchronization tool for employee information from BambooHR to ➡️ Microsoft Entra ID.
+# BHR2Entra
+### A one-way synchronization tool for employee information from BambooHR to ➡️ Microsoft Entra ID.
 
 #### *This requires an understanding of both BambooHR as well as Entra ID Enterprise Applications.* 
 ## Prerequisites
