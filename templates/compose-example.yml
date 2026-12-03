@@ -1,11 +1,14 @@
 services:
-  sted:
-    image: sted:latest
+  bhr2entra:
+    image: bhr2entra:latest
     environment:
       - BHR_API=
-      - STORAGE_CONNECTION_STRING=
+      - BHR_SUB=
+      - APP_CLIENT_ID=
+      - APP_SECRET_KEY=
       - RECIPIENT_EMAIL=
       - SEND_AS_EMAIL=
       - TENANT_ID=
-      - APP_CLIENT_ID=
-      - APP_SECRET_KEY=
+      - NEW_USER_PASSWORD=
+      - EMAIL_DOMAIN=
+      - NO_SUPERVISOR_UPNS=
